@@ -1,0 +1,22 @@
+MHD_Pathlines source data
+
+448^3 time-resolved JHTDB MHD cube:
+
+DATA_ROOT =
+/home/idies/workspace/Storage/elenceq/mhd_work/jhtdb_mhd1024/elsasser_448_long_richardson_v1
+
+U_DIR =
+/home/idies/workspace/Storage/elenceq/mhd_work/jhtdb_mhd1024/elsasser_448_long_richardson_v1/raw_u_cubes
+
+B_DIR =
+/home/idies/workspace/Storage/elenceq/mhd_work/jhtdb_mhd1024/elsasser_448_long_richardson_v1/raw_b_cubes
+
+Files:
+u_t0001.npy, u_t0017.npy, ..., u_t1025.npy
+b_t0001.npy, b_t0017.npy, ..., b_t1025.npy
+
+Shape:
+(448, 448, 448, 3)
+
+Number of snapshots:
+65
